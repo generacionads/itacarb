@@ -145,11 +145,26 @@
       ],
       "faqHeading": "Frequently asked questions we've received from healthcare sector brands",
       "faqs": [
-        "How do you differentiate your clinic if you offer the same services as the competition?",
-        "Which channels actually work in healthcare?",
-        "How do we attract new patients without relying solely on word of mouth?",
-        "Do you only work with large groups, or also with independent clinics?",
-        "How do we carry the trust we build in the consultation room over to our digital presence?"
+        {
+          "q": "How do you differentiate your clinic if you offer the same services as the competition?",
+          "a": "You don't stand out through the service, but through your focus and how you communicate it. The clinics that stand out choose something concrete —a signature treatment, a type of patient, a way of caring— and make it clearly visible, instead of trying to be “for everyone”. Our work starts by finding that real (not invented) angle and carrying it over to your website, your ads and your reviews."
+        },
+        {
+          "q": "Which channels actually work in healthcare?",
+          "a": "The ones that match how your patient searches, not all at once. In general, combining local SEO, your Google Business Profile and reviews works to reach people who already have the need (implants, orthodontics, a first consultation), Google Ads for the demand that is actively looking for you, and Meta/Instagram to spark interest in aesthetic treatments. Doctoralia usually completes the picture. What we don't recommend is splitting the budget equally: first we look at what your patient searches for and where."
+        },
+        {
+          "q": "How do we attract new patients without relying solely on word of mouth?",
+          "a": "By building your own channels that keep working even when you aren't being recommended: Google rankings, a local profile with good reviews, and measurable campaigns that bring first visits. Word of mouth will keep coming, but it stops being your only source. The key is having a system —people find you when they search, trust you when they reach your website, and booking is easy— and measuring how much each new patient costs you per treatment."
+        },
+        {
+          "q": "Do you only work with large groups, or also with independent clinics?",
+          "a": "Both. A good part of our healthcare portfolio is independent and mid-sized clinics —dental and aesthetic medicine—, not just large groups. What matters to us isn't size, but whether there is room to grow with marketing and a will to do it well; we adapt the scope and the budget to each case."
+        },
+        {
+          "q": "How do we carry the trust we build in the consultation room over to our digital presence?",
+          "a": "By making visible online what you already do well in the consultation room: real results, patient opinions, your team and the criteria you treat with. Digital trust is built on proof (cases and reviews, always within healthcare advertising regulations), a clear website that answers questions before the appointment, and communication that sounds like a healthcare professional, not an aggressive offer. That respect for regulations also protects you and sets you apart."
+        }
       ]
     },
     "arquitectura": {
@@ -166,10 +181,22 @@
       ],
       "faqHeading": "Frequently asked questions we've received from construction sector brands",
       "faqs": [
-        "How do we reach higher-profile developers or private clients?",
-        "How do we filter out from the start the clients who aren't a fit for us?",
-        "Does it make sense to open new service lines, or focus on what we do best?",
-        "How do we manage the brand when the studio depends too heavily on the founding partner?"
+        {
+          "q": "How do we reach higher-profile developers or private clients?",
+          "a": "By making your best work the first thing people see when they search for you or when someone recommends you. This kind of client decides on judgement and trust, not on price: they need to see projects at the level they want, understand how you work, and find a presence that conveys credibility. It is achieved by combining a portfolio treated as a sales argument (not as a gallery), SEO and campaigns segmented by project type, and signals of authority —publications, awards, case studies— that justify a high ticket."
+        },
+        {
+          "q": "How do we filter out from the start the clients who aren't a fit for us?",
+          "a": "By communicating clearly who you work for and who you don't. When your website, copy and examples show your specialty, your budget range and your way of working, the client who isn't a fit rules themselves out before contacting you. It is more profitable to attract fewer but suitable people than to fill your inbox with enquiries that will never close; part of our work is refining that message and the contact form so that they qualify."
+        },
+        {
+          "q": "Does it make sense to open new service lines, or focus on what we do best?",
+          "a": "Almost always, focus before diversification. Specialising makes you easier to remember, to recommend and to position, and usually lets you charge more; opening new lines makes sense when the main one is already established or when they are services the same client naturally asks you for. There is no single answer: it depends on your portfolio, your capacity and your market, and it is exactly the kind of decision we analyse before touching any marketing."
+        },
+        {
+          "q": "How do we manage the brand when the studio depends too heavily on the founding partner?",
+          "a": "By building a studio brand without giving up the founder's, leaning on it. The partner's reputation is a huge asset: the idea isn't to hide it, but to stop it being the only point of contact. It is achieved by giving visibility to the team and the method, signing projects as a studio, documenting how you work, and creating channels (website, content, case studies) that build trust even when the founder isn't in every meeting. That way the studio gains value of its own and is less vulnerable."
+        }
       ]
     },
     "industrial": {
@@ -186,11 +213,26 @@
       ],
       "faqHeading": "Frequently asked questions we've received from industrial sector brands",
       "faqs": [
-        "Does it make sense to invest in brand when our clients choose us based on price or relationships?",
-        "How do we communicate complex technical proposals clearly and compellingly?",
-        "How do we open new markets without relying on the contact network we already have?",
-        "How do we reach decision-makers inside large companies when we don't know anyone there?",
-        "What's the point of having a digital presence if our clients don't look for us online?"
+        {
+          "q": "Does it make sense to invest in brand when our clients choose us based on price or relationships?",
+          "a": "Yes, and precisely for that reason: brand is what gets you out of competing on price alone. When an industrial company is recognisable and conveys reliability, it stops being “just another supplier competing over cents” and starts being chosen on trust, which protects your margins. It isn't about making pretty marketing, but about making your technical credibility, your cases and your track record visible before they ask for a quote. And the personal relationship, which is your great asset, doesn't go away: brand lets you reach those who don't know you yet."
+        },
+        {
+          "q": "How do we communicate complex technical proposals clearly and compellingly?",
+          "a": "By translating the technical data sheet into what the client gains: lower cost, less downtime, more safety, regulatory compliance. The technical detail matters and must be there, but the decision-maker first needs to understand the problem you solve and the proof that it works (a case, a figure, a reference). Our job is to organise that message on two levels —the clear benefit on top, the technical depth underneath— with diagrams, use cases and materials your sales team can use at every stage of the sale."
+        },
+        {
+          "q": "How do we open new markets without relying on the contact network we already have?",
+          "a": "By creating channels that generate opportunities on their own, beyond who you happen to know. For an industrial company that usually means ranking for the technical terms your clients search for, a website that turns visits into enquiries, LinkedIn to reach specific profiles and, when it makes sense, campaigns segmented by sector or application. Your contact network will remain valuable, but it stops being the ceiling of your growth: the goal is a flow of opportunities that doesn't depend only on trade fairs and referrals."
+        },
+        {
+          "q": "How do we reach decision-makers inside large companies when we don't know anyone there?",
+          "a": "By combining visibility with a concrete account strategy. In a large company, a single person rarely decides: there is someone who spots the need, someone who validates the technical side and someone who signs. You reach them by being present when they research (technical content, SEO, LinkedIn) and, in parallel, by working a short list of target accounts with tailored messages —what is known as ABM—, instead of sending generic communications. It is a game of consistency and relevance more than of prior contacts."
+        },
+        {
+          "q": "What's the point of having a digital presence if our clients don't look for us online?",
+          "a": "So that you get validated once you're already on the table, even if the first contact doesn't come from the internet. Today, before closing with an industrial supplier, almost every decision-maker checks your website, your LinkedIn and your track record; if they find nothing solid, it raises doubts, and if they find a better-positioned competitor, an alternative appears. Besides, more and more technical searches start on Google or in AI tools, so “our clients don't look for us online” often means “they just can't find us yet”. Digital presence works on your credibility quietly, even in sales that close in person."
+        }
       ]
     },
     "ctaLabel": "Learn more",

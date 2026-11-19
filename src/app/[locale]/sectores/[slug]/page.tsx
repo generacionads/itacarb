@@ -6,7 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { RevealH2 } from "@/components/ui/RevealH2";
 import { AccordionItem } from "@/components/ui/Accordion";
 import { SectorNewsletter } from "@/components/ui/SectorNewsletter";
-import { Link } from "@/i18n/navigation";
+import { Link, getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { SLUG_TO_SECTOR, SECTORS } from "@/lib/sectores";
 
@@ -25,9 +25,16 @@ export async function generateMetadata({
   const sectorKey = SLUG_TO_SECTOR[slug];
   if (!sectorKey) return {};
   const t = await getTranslations({ locale, namespace: "sectoresPage" });
+  const href = { pathname: "/sectores/[slug]", params: { slug } } as const;
   return {
     title: t(`${sectorKey}.heading`),
     description: t(`${sectorKey}.paragraph`),
+    alternates: {
+      canonical: getPathname({ locale, href }),
+      languages: Object.fromEntries(
+        routing.locales.map((loc) => [loc, getPathname({ locale: loc, href })])
+      ),
+    },
   };
 }
 
@@ -46,7 +53,7 @@ export default async function SectorDetailPage({
   const td = await getTranslations({ locale, namespace: "sectorDetailPage" });
 
   const opportunities = t.raw(`${sectorKey}.opportunities`) as string[];
-  const faqs = t.raw(`${sectorKey}.faqs`) as string[];
+  const faqs = t.raw(`${sectorKey}.faqs`) as { q: string; a: string }[];
 
   const brevoListId = Number(process.env[SECTORS[sectorKey].brevoListEnvKey]) || 26;
 
@@ -111,8 +118,10 @@ export default async function SectorDetailPage({
             {t(`${sectorKey}.faqHeading`)}
           </h2>
           <div className="flex flex-col border-t border-brand-border max-w-[720px]">
-            {faqs.map((q) => (
-              <AccordionItem key={q} label={q} />
+            {faqs.map((item) => (
+              <AccordionItem key={item.q} label={item.q}>
+                <p className="text-brand-muted text-[16px] font-light leading-relaxed">{item.a}</p>
+              </AccordionItem>
             ))}
           </div>
         </div>

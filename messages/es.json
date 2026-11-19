@@ -145,11 +145,26 @@
       ],
       "faqHeading": "Preguntas Frecuentes que hemos recibido de marcas en el sector de la salud",
       "faqs": [
-        "¿Cómo diferencias tu clínica si ofreces los mismos servicios que la competencia?",
-        "¿Qué canales funcionan realmente en salud?",
-        "¿Cómo atraemos pacientes nuevos sin depender solo del boca a boca?",
-        "¿Trabajáis solo con grandes grupos o también con clínicas independientes?",
-        "¿Cómo trasladamos la confianza que generamos en consulta a nuestra presencia digital?"
+        {
+          "q": "¿Cómo diferencias tu clínica si ofreces los mismos servicios que la competencia?",
+          "a": "No te diferencias por el servicio, sino por el foco y por cómo lo comunicas. Las clínicas que destacan eligen algo concreto —un tratamiento estrella, un tipo de paciente, una forma de atender— y lo hacen visible con claridad, en lugar de intentar ser “para todo el mundo”. Nuestro trabajo empieza por encontrar ese ángulo real (no inventado) y trasladarlo a tu web, tus anuncios y tus reseñas."
+        },
+        {
+          "q": "¿Qué canales funcionan realmente en salud?",
+          "a": "Los que coinciden con cómo busca tu paciente, no todos a la vez. En general funciona combinar SEO local, ficha de Google y reseñas para captar a quien ya tiene la necesidad (implantes, ortodoncia, una primera consulta), Google Ads para esa demanda que te busca activamente, y Meta/Instagram para despertar interés en tratamientos estéticos. Doctoralia suele completar la foto. Lo que no recomendamos es repartir el presupuesto por igual: primero miramos qué busca tu paciente y por dónde."
+        },
+        {
+          "q": "¿Cómo atraemos pacientes nuevos sin depender solo del boca a boca?",
+          "a": "Construyendo canales propios que trabajan aunque tú no estés recomendando: posicionamiento en Google, una ficha local con buenas reseñas y campañas medibles que traen primeras visitas. El boca a boca seguirá llegando, pero deja de ser tu única fuente. La clave es tener un sistema —que te encuentren cuando buscan, que confíen al llegar a tu web y que pedir cita sea fácil— y medir cuánto te cuesta cada paciente nuevo por tratamiento."
+        },
+        {
+          "q": "¿Trabajáis solo con grandes grupos o también con clínicas independientes?",
+          "a": "Con ambos. Buena parte de nuestra cartera en salud son clínicas independientes y de tamaño medio —dentales y de medicina estética—, no solo grandes grupos. Lo que nos importa no es el tamaño, sino que haya recorrido para crecer con marketing y ganas de hacerlo bien; el alcance y el presupuesto los adaptamos a cada caso."
+        },
+        {
+          "q": "¿Cómo trasladamos la confianza que generamos en consulta a nuestra presencia digital?",
+          "a": "Haciendo visible online lo que ya haces bien en consulta: resultados reales, opiniones de pacientes, tu equipo y el criterio con el que tratáis. La confianza digital se construye con prueba (casos y reseñas, siempre dentro de la normativa de publicidad sanitaria), con una web clara que resuelve dudas antes de la cita y con una comunicación que suena a profesional sanitario, no a oferta agresiva. Ese respeto a la normativa, además, te protege y te diferencia."
+        }
       ]
     },
     "arquitectura": {
@@ -166,10 +181,22 @@
       ],
       "faqHeading": "Preguntas Frecuentes que hemos recibido de marcas en el sector de la construcción",
       "faqs": [
-        "¿Cómo llegamos a promotores o clientes privados de mayor perfil?",
-        "¿Cómo filtramos desde el principio a los clientes que no encajan con nosotros?",
-        "¿Tiene sentido abrir nuevas líneas de servicio o focalizarnos en lo que mejor hacemos?",
-        "¿Cómo gestionamos la marca cuando el estudio depende demasiado de la figura del socio fundador?"
+        {
+          "q": "¿Cómo llegamos a promotores o clientes privados de mayor perfil?",
+          "a": "Haciendo que tu mejor trabajo sea lo primero que ven cuando te buscan o cuando alguien te recomienda. Ese perfil de cliente decide por criterio y por confianza, no por precio: necesita ver proyectos del nivel que quiere, entender tu forma de trabajar y encontrarte con una presencia que transmita solvencia. Se consigue combinando un portfolio tratado como argumento de venta (no como galería), SEO y campañas segmentadas por tipo de proyecto, y señales de autoridad —publicaciones, premios, casos— que justifiquen un ticket alto."
+        },
+        {
+          "q": "¿Cómo filtramos desde el principio a los clientes que no encajan con nosotros?",
+          "a": "Comunicando con claridad para quién trabajáis y para quién no. Cuando la web, los textos y los ejemplos muestran tu especialidad, tu rango de presupuesto y tu manera de trabajar, el cliente que no encaja se autodescarta antes de escribirte. Es más rentable atraer a menos personas pero adecuadas que llenar la bandeja de consultas que nunca se cerrarán; parte de nuestro trabajo es afinar ese mensaje y el formulario de contacto para que cualifiquen."
+        },
+        {
+          "q": "¿Tiene sentido abrir nuevas líneas de servicio o focalizarnos en lo que mejor hacemos?",
+          "a": "Casi siempre, foco antes que diversificación. Especializarte te hace más fácil de recordar, de recomendar y de posicionar, y suele permitir cobrar más; abrir líneas nuevas tiene sentido cuando la principal ya está consolidada o cuando son servicios que el mismo cliente te pide de forma natural. No hay respuesta única: depende de tu cartera, tu capacidad y tu mercado, y es justo el tipo de decisión que analizamos antes de tocar nada de marketing."
+        },
+        {
+          "q": "¿Cómo gestionamos la marca cuando el estudio depende demasiado de la figura del socio fundador?",
+          "a": "Construyendo marca de estudio sin renunciar a la del fundador, apoyándote en ella. La reputación del socio es un activo enorme: la idea no es esconderla, sino que deje de ser el único punto de contacto. Se consigue dando visibilidad al equipo y al método, firmando los proyectos como estudio, documentando vuestra forma de trabajar y creando canales (web, contenidos, casos) que generen confianza aunque el fundador no esté en cada reunión. Así el estudio gana valor propio y es menos vulnerable."
+        }
       ]
     },
     "industrial": {
@@ -186,11 +213,26 @@
       ],
       "faqHeading": "Preguntas Frecuentes que hemos recibido de marcas en el sector industrial",
       "faqs": [
-        "¿Tiene sentido invertir en marca cuando nuestros clientes nos eligen por precio o por relación?",
-        "¿Cómo comunicamos propuestas técnicas complejas de forma clara y atractiva?",
-        "¿Cómo abrimos nuevos mercados sin depender de la red de contactos que ya tenemos?",
-        "¿Cómo llegamos a decisores dentro de empresas grandes sin conocer a nadie dentro?",
-        "¿Para qué sirve tener presencia digital si nuestros clientes no nos buscan por internet?"
+        {
+          "q": "¿Tiene sentido invertir en marca cuando nuestros clientes nos eligen por precio o por relación?",
+          "a": "Sí, y precisamente por eso: la marca es lo que te saca de competir solo por precio. Cuando una empresa industrial es reconocible y transmite fiabilidad, deja de ser “un proveedor más que compite por céntimos” y empieza a elegirse por confianza, lo que protege tus márgenes. No se trata de hacer marketing bonito, sino de que tu solvencia técnica, tus casos y tu trayectoria sean visibles antes de que te pidan presupuesto. Y la relación personal, que es tu gran activo, no desaparece: la marca hace que llegues a quien todavía no te conoce."
+        },
+        {
+          "q": "¿Cómo comunicamos propuestas técnicas complejas de forma clara y atractiva?",
+          "a": "Traduciendo la ficha técnica a lo que el cliente gana: menos coste, menos paradas, más seguridad, cumplimiento de norma. El detalle técnico importa y debe estar, pero quien decide necesita entender primero el problema que le resuelves y la prueba de que funciona (un caso, una cifra, una referencia). Nuestro trabajo es ordenar ese mensaje en dos niveles —el beneficio claro arriba, la profundidad técnica debajo— con esquemas, casos de uso y materiales que tu equipo comercial pueda usar en cada fase de la venta."
+        },
+        {
+          "q": "¿Cómo abrimos nuevos mercados sin depender de la red de contactos que ya tenemos?",
+          "a": "Creando canales que generan oportunidades por sí solos, más allá de a quién conozcáis. Para una industrial eso suele ser posicionamiento en los términos técnicos que buscan tus clientes, una web que convierte visitas en consultas, LinkedIn para llegar a perfiles concretos y, cuando interesa, campañas segmentadas por sector o aplicación. La red de contactos seguirá siendo valiosa, pero deja de ser el techo de tu crecimiento: el objetivo es un flujo de oportunidades que no dependa solo de ferias y referencias."
+        },
+        {
+          "q": "¿Cómo llegamos a decisores dentro de empresas grandes sin conocer a nadie dentro?",
+          "a": "Combinando visibilidad con una estrategia de cuentas concreta. En una empresa grande rara vez decide una sola persona: hay quien detecta la necesidad, quien valida lo técnico y quien firma. Se llega a ellos estando presente cuando investigan (contenido técnico, SEO, LinkedIn) y, en paralelo, trabajando una lista corta de cuentas objetivo con mensajes hechos a su medida —lo que se conoce como ABM—, en vez de lanzar comunicaciones genéricas. Es un juego de constancia y relevancia más que de contactos previos."
+        },
+        {
+          "q": "¿Para qué sirve tener presencia digital si nuestros clientes no nos buscan por internet?",
+          "a": "Para que te validen cuando ya estás sobre la mesa, aunque el primer contacto no venga de internet. Hoy, antes de cerrar con un proveedor industrial, casi todo decisor comprueba tu web, tu LinkedIn y tu trayectoria; si no encuentra nada sólido, genera dudas, y si encuentra a un competidor mejor posicionado, aparece una alternativa. Además, cada vez más búsquedas técnicas empiezan en Google o en herramientas de IA, así que “no nos buscan por internet” suele significar “no nos encuentran todavía”. La presencia digital trabaja tu credibilidad en silencio, incluso en ventas que se cierran en persona."
+        }
       ]
     },
     "ctaLabel": "Saber más",

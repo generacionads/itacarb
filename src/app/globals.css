@@ -102,3 +102,34 @@ button[aria-expanded="true"] .accordion-v-bar {
   .logo-strip { animation: none !important; }
 }
 
+
+/* ─── Calculadora de propuestas (blog): PDF vía impresión del navegador ───── */
+.itc-calc-print {
+  display: none;
+}
+@media print {
+  html.itc-printing body * {
+    visibility: hidden !important;
+  }
+  html.itc-printing .itc-calc-print,
+  html.itc-printing .itc-calc-print * {
+    visibility: visible !important;
+  }
+  html.itc-printing .itc-calc-print {
+    display: block !important;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000;
+    background: #fff;
+  }
+  .itc-calc-print h2 { font-size: 20px; margin: 0 0 4px; }
+  .itc-calc-print p { font-size: 12px; margin: 0 0 16px; }
+  .itc-calc-print table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .itc-calc-print th,
+  .itc-calc-print td { border: 1px solid #999; padding: 6px 8px; text-align: left; }
+  .itc-calc-print tfoot td { font-weight: bold; }
+}

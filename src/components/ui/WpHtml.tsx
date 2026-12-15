@@ -1,5 +1,7 @@
 import { cn } from "@/lib/utils";
 import { Interactive } from "@/components/blog/interactive";
+import { EmbeddedFragment } from "@/components/blog/EmbeddedFragment";
+import { cleanProse, parseContent } from "@/lib/wp-content";
 
 const PROSE = cn(
   "text-foreground text-[20px] font-light leading-[1.75]",
@@ -22,30 +24,42 @@ const PROSE = cn(
   "[&_th]:text-left [&_th]:font-medium [&_th]:text-foreground [&_th]:px-4 [&_th]:py-3 [&_th]:border-b-2 [&_th]:border-brand-accent [&_th]:bg-brand-light",
   "[&_td]:px-4 [&_td]:py-3 [&_td]:border-b [&_td]:border-brand-border [&_td]:text-foreground [&_td]:font-light [&_td]:align-top",
   "[&_tr:last-child_td]:border-b-0",
+  // Bloques nativos de WordPress (clases permitidas en lib/wp-content.ts)
+  "[&_.has-text-align-center]:text-center [&_.has-text-align-right]:text-right [&_.has-text-align-left]:text-left",
+  "[&_.aligncenter]:mx-auto [&_.aligncenter]:block [&_figure.aligncenter]:text-center",
+  "sm:[&_.alignleft]:float-left sm:[&_.alignleft]:mr-6 sm:[&_.alignleft]:mb-4 sm:[&_.alignleft]:max-w-[50%]",
+  "sm:[&_.alignright]:float-right sm:[&_.alignright]:ml-6 sm:[&_.alignright]:mb-4 sm:[&_.alignright]:max-w-[50%]",
+  "[&_figcaption]:text-[14px] [&_figcaption]:text-brand-muted [&_figcaption]:mt-2 [&_figcaption]:text-center [&_figcaption]:leading-snug",
+  "[&_.wp-block-table]:overflow-x-auto [&_.wp-block-table_table]:min-w-[36rem]",
+  "[&_.wp-block-buttons]:flex [&_.wp-block-buttons]:flex-wrap [&_.wp-block-buttons]:gap-3 [&_.wp-block-buttons]:my-8",
+  "[&_.wp-block-button__link]:inline-flex [&_.wp-block-button__link]:items-center [&_.wp-block-button__link]:bg-brand-accent [&_.wp-block-button__link]:text-background [&_.wp-block-button__link]:no-underline [&_.wp-block-button__link]:px-6 [&_.wp-block-button__link]:py-3 [&_.wp-block-button__link]:text-[18px] [&_.wp-block-button__link]:font-medium [&_.wp-block-button__link]:opacity-100 [&_.wp-block-button__link:hover]:bg-brand-accent-dark [&_.wp-block-button__link:hover]:opacity-100",
+  "[&_.is-style-outline_.wp-block-button__link]:bg-transparent [&_.is-style-outline_.wp-block-button__link]:text-foreground [&_.is-style-outline_.wp-block-button__link]:border [&_.is-style-outline_.wp-block-button__link]:border-foreground [&_.is-style-outline_.wp-block-button__link:hover]:bg-foreground [&_.is-style-outline_.wp-block-button__link:hover]:text-background",
+  "[&_.wp-block-columns]:grid [&_.wp-block-columns]:gap-6 [&_.wp-block-columns]:my-8 sm:[&_.wp-block-columns]:grid-flow-col sm:[&_.wp-block-columns]:auto-cols-fr",
+  "[&_.wp-block-gallery]:grid [&_.wp-block-gallery]:grid-cols-2 [&_.wp-block-gallery]:gap-4 [&_.wp-block-gallery]:my-8 sm:[&_.wp-block-gallery]:grid-cols-3 [&_.wp-block-gallery_img]:my-0",
+  "[&_iframe]:w-full [&_iframe]:aspect-video [&_iframe]:border-0 [&_.wp-block-embed]:my-8",
+  "[&_details]:border [&_details]:border-brand-border [&_details]:bg-background [&_details]:my-3 [&_summary]:cursor-pointer [&_summary]:font-medium [&_summary]:px-4 [&_summary]:py-3 [&_details>:not(summary)]:px-4 [&_details>:not(summary)]:pb-3",
+  "[&_mark]:bg-brand-accent/20 [&_mark]:px-1 [&_mark]:text-foreground",
 );
 
-/** Marcador de un interactivo dentro del contenido de WordPress: `[[interactivo:quiz-modelo]]`. */
-const MARKER_RE = /(?:<p[^>]*>\s*)?\[\[interactivo:([a-z0-9-]+)\]\](?:\s*<\/p>)?/gi;
-
-function cleanProse(html: string): string {
-  return html.replace(/\s+class="[^"]*"/g, "").replace(/\s+id="[^"]*"/g, "");
-}
-
 /**
- * Contenido de un post de WordPress. La prosa se pinta como HTML (sin clases ni ids);
- * cada marcador `[[interactivo:nombre]]` se sustituye por su componente React, que queda
- * fuera del bloque de prosa para no heredar sus estilos de párrafos, títulos y enlaces.
+ * Contenido de un post de WordPress. Contrato para editores: docs/guia-estilos-blog.md
+ *  - Prosa (bloques nativos): se pinta como HTML con los estilos de PROSE.
+ *  - `[[interactivo:nombre]]`: componente React registrado.
+ *  - `<div class="itc …">`: fragmento autónomo (HTML + CSS + JS) que conserva sus clases y scripts.
+ * Interactivos y fragmentos quedan fuera del bloque de prosa para no heredar sus estilos.
  */
 export function WpHtml({ html }: { html: string }) {
-  const parts = html.split(MARKER_RE);
-
   return (
     <div>
-      {parts.map((part, i) => {
-        // split con grupo de captura: los índices impares son los nombres de interactivo.
-        if (i % 2 === 1) return <Interactive key={i} name={part.toLowerCase()} />;
-        if (!part.trim()) return null;
-        return <div key={i} className={PROSE} dangerouslySetInnerHTML={{ __html: cleanProse(part) }} />;
+      {parseContent(html).map((part, i) => {
+        switch (part.kind) {
+          case "marker":
+            return <Interactive key={i} name={part.name} />;
+          case "fragment":
+            return <EmbeddedFragment key={i} html={part.html} scripts={part.scripts} />;
+          default:
+            return <div key={i} className={PROSE} dangerouslySetInnerHTML={{ __html: cleanProse(part.html) }} />;
+        }
       })}
     </div>
   );

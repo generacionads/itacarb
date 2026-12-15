@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@theme inline {
+@theme inline static {
   /* Brand colors */
   --color-brand-primary:     #1a1a2e; /* azul oscuro corporativo (reserved) */
   --color-brand-accent:      #c8553d; /* terracota — CTAs, énfasis */

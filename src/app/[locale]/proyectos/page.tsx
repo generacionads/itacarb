@@ -13,7 +13,7 @@ import { Link } from "@/i18n/navigation";
 
 const HEADER_H = 72;
 
-const sectorIds = ["sanitarios", "arquitectura", "industrial", "otros"] as const;
+const sectorIds = ["sanitarios", "ecommerce", "industrial", "otros"] as const;
 
 interface ProjectMeta {
   id: string;
@@ -38,7 +38,7 @@ const projectsMeta: ProjectMeta[] = [
   {
     id: "paralelo-estudio",
     slug: "paralelo-estudio",
-    sector: "arquitectura",
+    sector: "otros",
     name: "Paralelo Estudio",
     image: "/projects/arquitectura y diseño/paralelo-estudio/Img_01_Grupo-PARALELO.webp",
     objectPosition: "center center",
@@ -65,7 +65,7 @@ const projectsMeta: ProjectMeta[] = [
   {
     id: "cm-cosmetica",
     slug: "cm-cosmetica",
-    sector: "sanitarios",
+    sector: "ecommerce",
     name: "CM Cosmética Dermatológica",
     image: "/projects/otros sectores/cm-cosmetica/hero.webp",
     objectPosition: "center center",
@@ -74,7 +74,7 @@ const projectsMeta: ProjectMeta[] = [
   {
     id: "af-iberia",
     slug: "af-iberia",
-    sector: "arquitectura",
+    sector: "otros",
     name: "AF Iberia",
     image: "/projects/arquitectura y diseño/af-iberia/hero.webp",
     objectPosition: "center center",
@@ -83,7 +83,7 @@ const projectsMeta: ProjectMeta[] = [
   {
     id: "artquitrabe",
     slug: "artquitrabe",
-    sector: "arquitectura",
+    sector: "otros",
     name: "Artquitrabe",
     image: "/projects/arquitectura y diseño/artquitrabe/hero.webp",
     objectPosition: "center center",
@@ -145,7 +145,7 @@ const projectsMeta: ProjectMeta[] = [
   {
     id: "milton-home",
     slug: "milton-home",
-    sector: "arquitectura",
+    sector: "otros",
     name: "Milton Home",
     image: "/projects/arquitectura y diseño/milton-homes/MiltonHomes-Promotora-Cantabria-26-2-scaled.jpg",
     featured: true,

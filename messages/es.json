@@ -123,7 +123,6 @@
     "sidebarAria": "Sectores",
     "nav": {
       "sanitarios": "Clínicas y sector salud",
-      "arquitectura": "Arquitectura y Diseño",
       "industrial": "Industrial",
       "otros": "Otros sectores"
     },
@@ -404,7 +403,7 @@
     "filterAria": "Filtrar por sector",
     "sectorsNav": {
       "sanitarios": "Clínicas y sector salud",
-      "arquitectura": "Arquitectura y Diseño",
+      "ecommerce": "Ecommerce",
       "industrial": "Industrial",
       "otros": "Otros sectores"
     },

@@ -8,7 +8,6 @@ const BASE_URL = "https://itacarb.es";
 
 const SECTOR_SLUGS = [
   "clinicas-y-sector-salud",
-  "arquitectura-y-diseno",
   "industrial",
 ];
 

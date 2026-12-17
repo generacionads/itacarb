@@ -3,10 +3,6 @@ export const SECTORS = {
     slug: "clinicas-y-sector-salud",
     brevoListEnvKey: "BREVO_LIST_SANITARIOS",
   },
-  arquitectura: {
-    slug: "arquitectura-y-diseno",
-    brevoListEnvKey: "BREVO_LIST_ARQUITECTURA",
-  },
   industrial: {
     slug: "industrial",
     brevoListEnvKey: "BREVO_LIST_INDUSTRIAL",

@@ -14,10 +14,10 @@ const projects = [
     objectPosition: "center center",
   },
   {
-    id: "paralelo-estudio",
-    slug: "paralelo-estudio",
-    name: "Paralelo Estudio",
-    image: "/projects/arquitectura y diseño/paralelo-estudio/Img_01_Grupo-PARALELO.webp",
+    id: "cm-cosmetica",
+    slug: "cm-cosmetica",
+    name: "CM Cosmética Dermatológica",
+    image: "/projects/otros sectores/cm-cosmetica/hero.webp",
     objectPosition: "center center",
   },
   {

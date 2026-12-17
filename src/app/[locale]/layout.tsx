@@ -6,6 +6,7 @@ import "../globals.css";
 import { routing } from "@/i18n/routing";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { GoogleTagManager } from "@/components/providers/GoogleTagManager";
+import { ContactClickTracker } from "@/components/providers/ContactClickTracker";
 import { CookieConsent } from "@/components/ui/CookieConsent";
 
 export function generateStaticParams() {
@@ -55,6 +56,7 @@ export default async function LocaleLayout({
       <body className="min-h-full flex flex-col">
         <NextIntlClientProvider>
           <GoogleTagManager />
+          <ContactClickTracker />
           <SmoothScroll>{children}</SmoothScroll>
           <CookieConsent />
         </NextIntlClientProvider>

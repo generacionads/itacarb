@@ -11,6 +11,8 @@ import { SidebarNav } from "@/components/ui/SidebarNav";
 import { MetricBox } from "@/components/ui/MetricBox";
 import { AccordionItem } from "@/components/ui/Accordion";
 import { ContactPpc } from "@/components/sections/ContactPpc";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { faqSchema } from "@/lib/schema";
 
 const HEADER_H = 72;
 
@@ -404,8 +406,11 @@ export default function PpcPage() {
     window.scrollTo({ top, behavior: "smooth" });
   }, []);
 
+  const faqLd = faqSchema(faqs);
+
   return (
     <>
+      {faqLd && <JsonLd data={faqLd} />}
       <Header />
       <main className="pt-16 sm:pt-[72px] bg-background min-h-screen flex flex-col">
 

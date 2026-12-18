@@ -9,6 +9,8 @@ import { SectorNewsletter } from "@/components/ui/SectorNewsletter";
 import { Link, getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { SLUG_TO_SECTOR, SECTORS } from "@/lib/sectores";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { faqSchema } from "@/lib/schema";
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
@@ -57,8 +59,11 @@ export default async function SectorDetailPage({
 
   const brevoListId = Number(process.env[SECTORS[sectorKey].brevoListEnvKey]) || 26;
 
+  const faqLd = faqSchema(faqs);
+
   return (
     <>
+      {faqLd && <JsonLd data={faqLd} />}
       <Header />
       <main className="pt-[72px] bg-background min-h-screen flex flex-col">
 

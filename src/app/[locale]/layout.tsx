@@ -8,6 +8,8 @@ import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { GoogleTagManager } from "@/components/providers/GoogleTagManager";
 import { ContactClickTracker } from "@/components/providers/ContactClickTracker";
 import { CookieConsent } from "@/components/ui/CookieConsent";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { organizationSchema } from "@/lib/schema";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -54,6 +56,7 @@ export default async function LocaleLayout({
         />
       </head>
       <body className="min-h-full flex flex-col">
+        <JsonLd data={organizationSchema()} />
         <NextIntlClientProvider>
           <GoogleTagManager />
           <ContactClickTracker />

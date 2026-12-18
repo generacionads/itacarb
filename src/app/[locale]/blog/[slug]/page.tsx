@@ -7,6 +7,8 @@ import { WpHtml } from "@/components/ui/WpHtml";
 import { ReadingProgress } from "@/components/ui/ReadingProgress";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { articleSchema, breadcrumbSchema, extractRankMathFaqs, faqSchema } from "@/lib/schema";
 
 const CATEGORY_LABELS: Record<string, string> = {
   "marketing": "Marketing",
@@ -100,8 +102,26 @@ export default async function ArticlePage({
     related.push(...extra);
   }
 
+  const jsonLd = [
+    articleSchema({
+      slug,
+      title: article.title,
+      description: article.excerpt,
+      imageUrl: article.cover?.url,
+      publishedAt: article.publishedAt,
+      updatedAt: article.updatedAt,
+    }),
+    breadcrumbSchema([
+      { name: "Inicio", path: "/" },
+      { name: "Blog", path: "/blog" },
+      { name: article.title, path: `/blog/${slug}` },
+    ]),
+    faqSchema(extractRankMathFaqs(article.contentHtml)),
+  ].filter((s): s is Record<string, unknown> => s !== null);
+
   return (
     <>
+      <JsonLd data={jsonLd} />
       <Header />
       <ReadingProgress />
       <main className="pt-[72px] bg-background min-h-screen flex flex-col">

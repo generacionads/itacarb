@@ -3,6 +3,8 @@ import { getArticles } from "@/lib/wordpress";
 import { getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { RECURSOS } from "@/lib/recursos";
+import { BENCHMARK_PATH } from "@/lib/benchmark";
+import { CONSULTA_PATH } from "@/lib/consulta";
 
 const BASE_URL = "https://itacarb.es";
 
@@ -70,6 +72,8 @@ const STATIC_ROUTES: MetadataRoute.Sitemap = [
   { url: `${BASE_URL}/blog`, priority: 0.8, changeFrequency: "weekly" },
   // Recursos: Spanish only, no /en variant
   { url: `${BASE_URL}/recursos`, priority: 0.7, changeFrequency: "monthly" },
+  { url: `${BASE_URL}${BENCHMARK_PATH}`, priority: 0.7, changeFrequency: "monthly" },
+  { url: `${BASE_URL}${CONSULTA_PATH}`, priority: 0.7, changeFrequency: "monthly" },
   ...RECURSOS.map((r) => ({
     url: `${BASE_URL}/recursos/${r.slug}`,
     priority: 0.7,

@@ -7,6 +7,8 @@ import { Container } from "@/components/ui/Container";
 import { RevealH2 } from "@/components/ui/RevealH2";
 import { Link, getPathname } from "@/i18n/navigation";
 import { RECURSOS, RECURSOS_COPY, RECURSOS_PATH } from "@/lib/recursos";
+import { BENCHMARK_COPY, BENCHMARK_PATH } from "@/lib/benchmark";
+import { CONSULTA_COPY, CONSULTA_PATH } from "@/lib/consulta";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -24,6 +26,28 @@ export default async function RecursosPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+
+  const cards = [
+    ...RECURSOS.map((r) => ({
+      key: r.slug,
+      href: { pathname: "/recursos/[slug]" as const, params: { slug: r.slug } },
+      name: r.name,
+      cardDescription: r.cardDescription,
+      image: r.image,
+      cta: RECURSOS_COPY.cardCta,
+    })),
+    ...[
+      { href: BENCHMARK_PATH, copy: BENCHMARK_COPY },
+      { href: CONSULTA_PATH, copy: CONSULTA_COPY },
+    ].map(({ href, copy }) => ({
+      key: href,
+      href,
+      name: copy.name,
+      cardDescription: copy.cardDescription,
+      image: { src: "", alt: "" },
+      cta: copy.cardCta,
+    })),
+  ];
 
   return (
     <>
@@ -43,10 +67,10 @@ export default async function RecursosPage({
             </p>
 
             <ul className="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
-              {RECURSOS.map((r) => (
-                <li key={r.slug}>
+              {cards.map((r) => (
+                <li key={r.key}>
                   <Link
-                    href={{ pathname: "/recursos/[slug]", params: { slug: r.slug } }}
+                    href={r.href}
                     className="group flex h-full flex-col border border-foreground"
                   >
                     <div className="relative aspect-[3/2] w-full overflow-hidden">
@@ -68,7 +92,7 @@ export default async function RecursosPage({
                       </h2>
                       <p className="text-brand-muted text-[15px] font-light leading-relaxed">{r.cardDescription}</p>
                       <span className="mt-auto flex items-center justify-between border-t border-brand-border pt-3 text-[14px] font-medium tracking-[0.04em] text-foreground">
-                        {RECURSOS_COPY.cardCta}
+                        {r.cta}
                         <svg
                           width="20"
                           height="20"

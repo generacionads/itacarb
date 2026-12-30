@@ -14,9 +14,18 @@ export const CONSULTA_COPY = {
   subtitle:
     "Elige el horario que mejor te venga. Cuéntanos tu situación y te decimos por dónde empezaríamos.",
   points: [
-    "Revisamos tu situación y tu objetivo",
-    "Te señalamos las principales palancas de mejora",
-    "Sin coste y sin compromiso",
+    {
+      title: "Tu punto de partida",
+      body: "Revisamos tu situación y tu objetivo para entender qué necesita tu negocio.",
+    },
+    {
+      title: "Palancas de mejora",
+      body: "Te señalamos las principales oportunidades y por dónde empezaríamos.",
+    },
+    {
+      title: "Sin compromiso",
+      body: "Son 15 minutos sin coste. Tú decides después si quieres dar el siguiente paso.",
+    },
   ],
-  cta: "Elegir horario",
+  cta: "Reservar mi consulta gratis",
 } as const;

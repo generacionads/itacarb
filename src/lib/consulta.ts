@@ -6,6 +6,7 @@ export const CONSULTA_COPY = {
   name: "Consulta gratis de 15 minutos",
   cardDescription: "Elige un horario y revisamos tu caso contigo, sin coste.",
   cardCta: "Reservar",
+  image: { src: "/recursos/consulta-gratis.webp", alt: "" },
   metaTitle: "Consulta gratis de marketing (15 minutos)",
   metaDescription:
     "Reserva una consulta gratis de 15 minutos con Ítacarb y revisamos juntos la situación de tu marketing.",

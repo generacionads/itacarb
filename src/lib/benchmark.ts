@@ -10,6 +10,7 @@ export const BENCHMARK_COPY = {
   cardDescription:
     "Compara tus métricas de Google, Meta y LinkedIn Ads con los rangos de tu sector.",
   cardCta: "Comparar",
+  image: { src: "/recursos/benchmark.webp", alt: "" },
   metaTitle: "Benchmark sectorial de campañas: CPL, CPA, CTR, CPM y ROAS",
   metaDescription:
     "Compara gratis el rendimiento de tus campañas de Google, Meta y LinkedIn Ads con los rangos de referencia de tu sector en España.",

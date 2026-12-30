@@ -44,7 +44,7 @@ export default async function RecursosPage({
       href,
       name: copy.name,
       cardDescription: copy.cardDescription,
-      image: { src: "", alt: "" },
+      image: copy.image,
       cta: copy.cardCta,
     })),
   ];

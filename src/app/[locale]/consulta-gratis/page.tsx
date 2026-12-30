@@ -27,16 +27,22 @@ export default async function ConsultaGratisPage({ params }: { params: Promise<{
       <Header />
       <main className="pt-[72px] bg-background text-foreground">
         <section className="py-16 sm:py-24">
-          <Container className="max-w-[760px]">
+          <Container className="max-w-[1080px]">
             <h1 className="text-4xl sm:text-5xl font-medium leading-tight tracking-[-0.04em]">
               {CONSULTA_COPY.heading}
             </h1>
-            <p className="mt-6 text-base sm:text-lg font-light leading-relaxed">{CONSULTA_COPY.subtitle}</p>
-            <ul className="mt-10 border-t border-brand-border">
-              {CONSULTA_COPY.points.map((point) => (
-                <li key={point} className="border-b border-brand-border py-4 font-light">{point}</li>
+            <p className="mt-6 max-w-[660px] text-base sm:text-lg font-light leading-relaxed">{CONSULTA_COPY.subtitle}</p>
+            <ol className="mt-12 grid gap-6 md:grid-cols-3">
+              {CONSULTA_COPY.points.map((point, i) => (
+                <li key={point.title} className="border border-brand-border p-6 lg:p-8">
+                  <span aria-hidden="true" className="flex size-10 items-center justify-center bg-brand-accent font-bold text-background">
+                    {i + 1}
+                  </span>
+                  <h2 className="mt-6 text-[20px] font-medium leading-snug tracking-[-0.02em]">{point.title}</h2>
+                  <p className="mt-3 text-[15px] font-light leading-relaxed text-brand-muted">{point.body}</p>
+                </li>
               ))}
-            </ul>
+            </ol>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className={button}>
               {CONSULTA_COPY.cta}
             </a>

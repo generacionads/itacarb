@@ -18,8 +18,9 @@ export const THANKS_PATH = "/gracias-pre-auditoria" as const;
 export const SUBMITTED_COOKIE = "pa_submitted";
 export const SUBMITTED_COOKIE_MAX_AGE = 60 * 60;
 
-/** URL para reservar llamada. Vacía = el hueco no se muestra en la página de gracias. */
-export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL ?? "";
+/** Calendario de la consulta gratis. NEXT_PUBLIC_BOOKING_URL permite cambiarlo sin tocar código. */
+export const BOOKING_URL =
+  process.env.NEXT_PUBLIC_BOOKING_URL || "https://calendar.app.google/NzcdUEyHq7rXw3zN9";
 
 export const PLAZO = "48 horas laborables";
 

@@ -29,5 +29,8 @@ export const routing = defineRouting({
     // Recursos descargables: copy solo en español (src/lib/recursos.ts), ruta compartida.
     "/recursos": "/recursos",
     "/recursos/[slug]": "/recursos/[slug]",
+    "/recursos/benchmark": "/recursos/benchmark",
+    // Consulta gratis: copy solo en español (src/lib/consulta.ts).
+    "/consulta-gratis": "/consulta-gratis",
   },
 });
